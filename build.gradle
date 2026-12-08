@@ -1,6 +1,1 @@
-plugins { id "com.android.application" }
-android {
-    namespace "com.xblue.app"
-    compileSdk 34
-    defaultConfig { applicationId "com.xblue.app"; minSdk 26; targetSdk 34; versionCode 1; versionName "1.0" }
-}
+ plugins { id "com.android.application" version "8.5.2" apply false }
